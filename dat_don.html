@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/dat-ban" method="post">
+        <p>
+            <label for="ho-ten">Họ tên</label>
+            <input type="text" id="ho-ten" name="ho_ten" required>
+        </p>
+        <p>
+            <label for="so-dien-thoai">Số điện thoại</label>
+            <input type="tel" id="so-dien-thoai" name="so_dien_thoai" pattern="0[0-9]{9}" required>
+        </p>
+        <p>
+            <label for="ngay-gio">Ngày đặt bàn</label>
+            <input type="date" id="ngay-gio" name="ngay_gio" required>
+        </p>
+        <p>
+            <label for="so-nguoi">Số người</label>
+            <input type="number" id="so-nguoi" name="so_nguoi" min="1" max="12" required value="1">
+        </p>
+        <p>
+            Chỗ ngồi
+            <input type="radio" id="ngoai-troi" name="cho-ngoi" required>
+            <label for="ngoai-troi">Ngoài trời</label>
+            <input type="radio" id="trong-nha" name="cho-ngoi" required>
+            <label for="trong-nha">Trong nhà</label>
+        </p>
+        <p>
+            Ghi chú
+            <textarea name="dip" id="dip" maxlength="150" placeholder="Dịp gì?"></textarea>
+        </p>
+
+        <button>Xác nhận đặt chỗ</button>
+        <button><a href="./index.html">Quay lại trang menu</a></button>
+    </form>
+</body>
+</html>
